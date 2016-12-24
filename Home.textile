@@ -1,6 +1,6 @@
 Welcome to the QGEditors.WinForms wiki!
 
-***ButtonEditControl***
+**ButtonEditControl**
 
 !http://images2015.cnblogs.com/blog/498627/201612/498627-20161224235501776-817858731.png!:.
 
@@ -11,13 +11,11 @@ Example:
 
 !http://images2015.cnblogs.com/blog/498627/201612/498627-20161223073702464-756757865.png!:.
 
-<pre><code>
-ButtonEditControl btnEdit1 = new ButtonEditControl();
+<pre><code>ButtonEditControl btnEdit1 = new ButtonEditControl();
 
 btnEdit1.Buttons.Add(new EditorButton());
 btnEdit1.Buttons.Add(new EditorButton(ButtonPredefines.Delete));
-panel1.Controls.Add(btnEdit1);
-</code></pre>
+panel1.Controls.Add(btnEdit1);</code></pre>
 
 ButtonPredefines 预置的按钮类型。
 
