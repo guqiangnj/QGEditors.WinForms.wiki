@@ -1,0 +1,79 @@
+Welcome to the QGEditors.WinForms wiki!
+
+***ButtonEditControl***
+
+!http://images2015.cnblogs.com/blog/498627/201612/498627-20161224235501776-817858731.png!:.
+
+Example:
+
+下面的代码创建一个 ButtonEditControl 实例，并将其放在一个名为 panel1 的 Panel 中。同时向 ButtonEditControl 实例中添加两个靠右顺序排列的按钮，第一个按钮使用默认的按钮类型（省略号），另一个按钮则改为 (ButtonPredefines.Delete) 。
+代码执行的结果显示如下︰
+
+!http://images2015.cnblogs.com/blog/498627/201612/498627-20161223073702464-756757865.png!:.
+
+<pre><code>
+ButtonEditControl btnEdit1 = new ButtonEditControl();
+
+btnEdit1.Buttons.Add(new EditorButton());
+btnEdit1.Buttons.Add(new EditorButton(ButtonPredefines.Delete));
+panel1.Controls.Add(btnEdit1);
+</code></pre>
+
+ButtonPredefines 预置的按钮类型。
+
+* AT	             
+!http://images2015.cnblogs.com/blog/498627/201612/498627-20161225003341979-2016690142.png!:.
+* Attachment	
+!http://images2015.cnblogs.com/blog/498627/201612/498627-20161225003410401-1983455014.png!:.
+* Backward	
+!http://images2015.cnblogs.com/blog/498627/201612/498627-20161225003431526-636378795.png!:.
+* Delete	
+!http://images2015.cnblogs.com/blog/498627/201612/498627-20161225003502604-348930240.png!:.
+* Edit	
+!http://images2015.cnblogs.com/blog/498627/201612/498627-20161225003511292-976685668.png!:.
+* Elipsis	
+!http://images2015.cnblogs.com/blog/498627/201612/498627-20161225003521229-1264222558.png!:.
+* Favorite	
+!http://images2015.cnblogs.com/blog/498627/201612/498627-20161225003529214-1132802821.png!:.
+* File	
+!http://images2015.cnblogs.com/blog/498627/201612/498627-20161225003537917-856679569.png!:.
+* Forward	
+!http://images2015.cnblogs.com/blog/498627/201612/498627-20161225003545714-47104060.png!:.
+* Help	
+!http://images2015.cnblogs.com/blog/498627/201612/498627-20161225003553761-805052975.png!:.
+* Left	
+!http://images2015.cnblogs.com/blog/498627/201612/498627-20161225003600651-1789459456.png!:.
+* Lock 	
+!http://images2015.cnblogs.com/blog/498627/201612/498627-20161225003607729-1400988839.png!:.
+* Loop 	
+!http://images2015.cnblogs.com/blog/498627/201612/498627-20161225003611776-5797999.png!:.
+* Mail 	
+!http://images2015.cnblogs.com/blog/498627/201612/498627-20161225003615464-361070892.png!:.
+* Minus 	
+!http://images2015.cnblogs.com/blog/498627/201612/498627-20161225003620292-179218215.png!:.
+* OK 	
+!http://images2015.cnblogs.com/blog/498627/201612/498627-20161225003623948-271063082.png!:.
+* Option 	
+!http://images2015.cnblogs.com/blog/498627/201612/498627-20161225003627620-1242602779.png!:.
+* Pause 	
+!http://images2015.cnblogs.com/blog/498627/201612/498627-20161225003631167-1922727915.png!:.
+* Play 	
+!http://images2015.cnblogs.com/blog/498627/201612/498627-20161225003635354-1966882810.png!:.
+* Plus 	
+!http://images2015.cnblogs.com/blog/498627/201612/498627-20161225003638682-257301182.png!:.
+* Redo 	
+!http://images2015.cnblogs.com/blog/498627/201612/498627-20161225003642511-83603217.png!:.
+* Right 	
+!http://images2015.cnblogs.com/blog/498627/201612/498627-20161225003645448-1389155137.png!:.
+* Save 	
+!http://images2015.cnblogs.com/blog/498627/201612/498627-20161225003649823-625237209.png!:.
+* Search	
+!http://images2015.cnblogs.com/blog/498627/201612/498627-20161225003653604-810913661.png!:.
+* Trash 	
+!http://images2015.cnblogs.com/blog/498627/201612/498627-20161225003658182-1008885117.png!:.
+* Undo 	
+!http://images2015.cnblogs.com/blog/498627/201612/498627-20161225003704182-1435586367.png!:.
+* Unlock 	
+!http://images2015.cnblogs.com/blog/498627/201612/498627-20161225003708073-158448852.png!:.
+* Up 	
+!http://images2015.cnblogs.com/blog/498627/201612/498627-20161225003711823-1968583208.png!:.
