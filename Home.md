@@ -1,6 +1,7 @@
 Welcome to the QGEditors.WinForms wiki!
 
 **ButtonEditControl**
+
 ![](http://images2015.cnblogs.com/blog/498627/201612/498627-20161224235501776-817858731.png)
 
 Example:
@@ -17,6 +18,8 @@ btnEdit1.Buttons.Add(new EditorButton(ButtonPredefines.Delete));
 panel1.Controls.Add(btnEdit1);`
 
 ButtonPredefines 预置的按钮类型。
+
+> > > kjl
 
 * AT	             ![](http://images2015.cnblogs.com/blog/498627/201612/498627-20161225003341979-2016690142.png)
 * Attachment	
